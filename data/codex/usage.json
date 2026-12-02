@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "codex-app-server",
   "summary": {
-    "lifetimeTokens": 2226647949,
-    "currentStreakDays": 27,
+    "lifetimeTokens": 2227340255,
+    "currentStreakDays": 28,
     "longestStreakDays": 48
   },
   "daily": {
@@ -108,6 +108,7 @@
     "2026-11-27": 3460701,
     "2026-11-28": 8835533,
     "2026-11-29": 129847,
-    "2026-11-30": 961115
+    "2026-11-30": 961115,
+    "2026-12-01": 692306
   }
 }
