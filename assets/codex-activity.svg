@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="326" viewBox="0 0 820 326" xml:lang="zh-CN" role="img" aria-labelledby="title description">
   <title id="title">Codex 活动</title>
-  <desc id="description">最近 52 周，截至 2026-12-06；汇总数据截至上次同步。累计 Token：2227340255。上次数据上传：2026-12-02 23:56 UTC+08:00。虚线方格表示未知，而非零用量。</desc>
+  <desc id="description">最近 52 周，截至 2026-12-06；汇总数据截至上次同步。累计 Token：2318425498。上次数据上传：2026-12-06 23:24 UTC+08:00。虚线方格表示未知，而非零用量。</desc>
   <rect x="0.5" y="0.5" width="819" height="325" rx="14" fill="#0d1117" stroke="#30363d"/>
   <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif;fill:#e6edf3}.muted{fill:#8b949e;font-size:11px}.metric{font-size:25px;font-weight:600}.label{font-size:11px;fill:#8b949e}</style>
   <text x="30" y="32" font-size="18" font-weight="600">Codex 活动</text>
-  <text x="30" y="77" class="label">累计 Token</text><text x="30" y="106" class="metric">22.27亿</text>
+  <text x="30" y="77" class="label">累计 Token</text><text x="30" y="106" class="metric">23.18亿</text>
   <text x="300" y="77" class="label">最长连续活跃</text><text x="300" y="106" class="metric">48 天</text>
-  <text x="610" y="77" class="label">目前连续天数</text><text x="610" y="106" class="metric">28 天</text>
+  <text x="610" y="77" class="label">目前连续天数</text><text x="610" y="106" class="metric">31 天</text>
   <g class="muted"><text x="30" y="134">12月</text><text x="72" y="134">1月</text><text x="142" y="134">2月</text><text x="198" y="134">3月</text><text x="254" y="134">4月</text><text x="310" y="134">5月</text><text x="380" y="134">6月</text><text x="436" y="134">7月</text><text x="492" y="134">8月</text><text x="562" y="134">9月</text><text x="618" y="134">10月</text><text x="688" y="134">11月</text><text x="744" y="134">12月</text></g>
   <rect x="30" y="145" width="10" height="10" rx="2" fill="#0d1117" stroke="#30363d"><title>2025-12-07: 显示范围外</title></rect>
   <rect x="30" y="159" width="10" height="10" rx="2" fill="#0d1117" stroke="#484f58" stroke-dasharray="2 2"><title>2025-12-08: 未知 / 尚未同步</title></rect>
@@ -368,9 +368,9 @@
   <rect x="744" y="145" width="10" height="10" rx="2" fill="#0e4429" stroke="#30363d"><title>2026-11-29: 129,847 Token</title></rect>
   <rect x="744" y="159" width="10" height="10" rx="2" fill="#0e4429" stroke="#30363d"><title>2026-11-30: 961,115 Token</title></rect>
   <rect x="744" y="173" width="10" height="10" rx="2" fill="#0e4429" stroke="#30363d"><title>2026-12-01: 692,306 Token</title></rect>
-  <rect x="744" y="187" width="10" height="10" rx="2" fill="#0d1117" stroke="#484f58" stroke-dasharray="2 2"><title>2026-12-02: 未知 / 尚未同步</title></rect>
-  <rect x="744" y="201" width="10" height="10" rx="2" fill="#0d1117" stroke="#484f58" stroke-dasharray="2 2"><title>2026-12-03: 未知 / 尚未同步</title></rect>
-  <rect x="744" y="215" width="10" height="10" rx="2" fill="#0d1117" stroke="#484f58" stroke-dasharray="2 2"><title>2026-12-04: 未知 / 尚未同步</title></rect>
+  <rect x="744" y="187" width="10" height="10" rx="2" fill="#0e4429" stroke="#30363d"><title>2026-12-02: 1,478,831 Token</title></rect>
+  <rect x="744" y="201" width="10" height="10" rx="2" fill="#39d353" stroke="#30363d"><title>2026-12-03: 71,197,082 Token</title></rect>
+  <rect x="744" y="215" width="10" height="10" rx="2" fill="#26a641" stroke="#30363d"><title>2026-12-04: 18,409,330 Token</title></rect>
   <rect x="744" y="229" width="10" height="10" rx="2" fill="#0d1117" stroke="#484f58" stroke-dasharray="2 2"><title>2026-12-05: 未知 / 尚未同步</title></rect>
   <rect x="758" y="145" width="10" height="10" rx="2" fill="#0d1117" stroke="#e6edf3" stroke-dasharray="2 2"><title>2026-12-06: 未知 / 尚未同步</title></rect>
   <rect x="758" y="159" width="10" height="10" rx="2" fill="#0d1117" stroke="#30363d"><title>2026-12-07: 未来日期</title></rect>
@@ -381,5 +381,5 @@
   <rect x="758" y="229" width="10" height="10" rx="2" fill="#0d1117" stroke="#30363d"><title>2026-12-12: 未来日期</title></rect>
   <rect x="30" y="259" width="10" height="10" rx="2" fill="#0d1117" stroke="#484f58" stroke-dasharray="2 2"/><text x="47" y="268" class="muted">未知 / 尚未同步</text>
   <text x="620" y="268" class="muted">少</text><rect x="656" y="259" width="10" height="10" rx="2" fill="#161b22"/><rect x="670" y="259" width="10" height="10" rx="2" fill="#0e4429"/><rect x="684" y="259" width="10" height="10" rx="2" fill="#006d32"/><rect x="698" y="259" width="10" height="10" rx="2" fill="#26a641"/><rect x="712" y="259" width="10" height="10" rx="2" fill="#39d353"/><text x="735" y="268" class="muted">多</text>
-  <text x="30" y="298" font-size="12">最后更新: 2026-12-02 23:56 UTC+08:00</text>
+  <text x="30" y="298" font-size="12">最后更新: 2026-12-06 23:24 UTC+08:00</text>
 </svg>
